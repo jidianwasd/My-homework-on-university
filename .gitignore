@@ -1,0 +1,19 @@
+# Claude Code
+.claude/
+
+# JetBrains IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Template
+*.docx
+
+# OS
+.DS_Store
+Thumbs.db
